@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+body {
+  overflow-x: hidden;
+}
+.sidebar {
+  background-color: var(--sidebar);
+  min-height: 100vh;
+  width: 17%;
+  top: 0;
+  font-size: 1em;
+}
+
+.title h1 {
+  color: var(--royal-blue);
+  font-size: 52px;
+  padding: 5px;
+  display: flex;
+  height: 60px;
+  background-color: var(--gray);
+  justify-content: center;
+  align-items: center;
+  font-family: "Metal Mania", system-ui;
+  font-weight: 600;
+}
+.tabs ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  margin-top: 20px;
+}
+
+.tabs .menu-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.tabs .menu-item:hover {
+  background-color: var(--hover); /* already defined */
+  transform: translateY(-2px); /* thoda noticeable lift */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25); /* softer, balanced */
+  transition: 0.3s ease-in-out;
+}
+
+.tabs .icon {
+  margin-right: 12px;
+  font-size: 30px;
+  color: var(--text);
+  font-size: 1.9em;
+}
+
+.tabs .menu-text {
+  font-size: 1.8em;
+  color: var(--text);
+  font-weight: 600;
+  font-family: "Playpen Sans", cursive;
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+}

@@ -1,0 +1,44 @@
+/* :root {
+  --blue: #1e3a8a;
+  --gray: #f8fafc;
+  --royal-blue: #2563eb;
+  --state-blue: #334155;
+  --blck: #1f2937;
+  --red: #dc2626;
+  --sidebar: #253145;
+  --dashboard: #1c2634;
+  --text: #949ea4;
+  --hover: #626c81ff;
+}*/
+
+:root {
+  --blue: #1d4ed8; /* cleaner primary blue */
+  --gray: #f1f5f9; /* soft off-white (eyes friendly) */
+  --royal-blue: #3b82f6; /* main accent (buttons, active) */
+  --state-blue: #334155; /* cards / sections (kept, it's good) */
+  --blck: #0f172a; /* deep slate instead of pure black */
+  --red: #ef4444; /* modern danger red */
+  --sidebar: #1e293b; /* darker, premium sidebar */
+  --dashboard: #0b1220; /* real dark dashboard background */
+  --text: #cbd5e1; /* MUCH better readability */
+  --hover: #475569; /* clear but not noisy hover */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+.App {
+  display: flex;
+  min-height: 100vh;
+  width: 100vw;
+  align-items: flex-start;
+}

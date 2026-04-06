@@ -1,0 +1,14 @@
+.fff {
+  margin-left: 230px;
+}
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html, body {
+background-color:  #1c2634;
+min-height: 607px;
+width: 1136px;
+}

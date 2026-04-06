@@ -1,0 +1,98 @@
+🔷 ADMIN PANEL (Authority + Control feel)
+
+Theme: Dark + Premium
+
+Primary (Sidebar / Topbar):
+Sidebar #253145
+
+Secondary (Cards / Borders):
+🔷 State Blue #334155
+
+Background (Main area):
+Dashboard  #1c2634;
+
+Text (Main):
+  Gray #f8fafc
+
+Text (Sidebar):
+Text #949dae
+
+Buttons (Action / Save):
+🔵 Royal Blue #2563EB
+
+Danger (Delete):
+🔴 Red #DC2626
+
+👉 Admin feel: power, control, seriousness
+
+
+
+
+
+🟢 TEACHER PANEL (Trust + Calm)
+
+Theme: Fresh + Professional
+
+Primary (Sidebar / Header):
+🟢 Green #15803D
+
+Secondary (Cards):
+🟩 Light Green #86EFAC
+
+Background:
+⚪ White #FFFFFF
+
+Text:
+⚫ Dark Slate #064E3B
+
+Buttons:
+🟢 Success Green #16A34A
+
+Info / Notice:
+🔵 Soft Blue #38BDF8
+
+👉 Teacher feel: responsibility, calm, trust
+
+
+
+
+
+🟣 STUDENT PANEL (Friendly + Motivating)
+
+Theme: Bright + Friendly
+
+Primary (Header / Sidebar):
+🟣 Indigo #4F46E5
+
+Secondary (Cards):
+🟪 Light Indigo #C7D2FE
+
+Background:
+⚪ Very Light Gray #F9FAFB
+
+Text:
+⚫ Gray #374151
+
+Buttons (Submit / View):
+🟣 Indigo Blue #6366F1
+
+Success:
+🟢 Green #22C55E
+
+👉 Student feel: friendly, modern, positive
+
+
+
+
+
+🧠 IMPORTANT RULE (sob panel er jonno)
+
+Sidebar / Header → Dark color
+
+Main content → Light background
+
+Text → Dark gray (pure black na)
+
+Buttons → Primary color only
+
+Max 3–4 colors per panel (beshi hole ugly lage)
